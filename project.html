@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project — Ahmad Hassan</title>
+  <meta name="description" content="Product design case study.">
+  <meta property="og:title" content="Project — Ahmad Hassan">
+  <meta property="og:description" content="Product design case study.">
+  <link rel="preconnect" href="https://rsms.me/">
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body data-page="project">
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Ahmad Hassan</a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="projects.html" class="nav__link">Work</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="projectDetail">
+
+    <section class="project-hero section section--first">
+      <div class="container">
+        <div class="project-hero__back">
+          <a href="projects.html" class="back-link">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            All Projects
+          </a>
+        </div>
+        <div class="project-hero__content">
+          <span class="project-hero__tag" id="projectIndustry"></span>
+          <h1 class="project-hero__title" id="projectTitle"></h1>
+          <p class="project-hero__description" id="projectDescription"></p>
+        </div>
+        <div class="project-hero__meta">
+          <div class="project-hero__meta-item">
+            <span class="project-hero__meta-label">Role</span>
+            <span class="project-hero__meta-value" id="projectRole"></span>
+          </div>
+          <div class="project-hero__meta-item">
+            <span class="project-hero__meta-label">Duration</span>
+            <span class="project-hero__meta-value" id="projectDuration"></span>
+          </div>
+          <div class="project-hero__meta-item">
+            <span class="project-hero__meta-label">Industry</span>
+            <span class="project-hero__meta-value" id="projectIndustryMeta"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-image section">
+      <div class="container container--full">
+        <div class="project-image__wrapper" id="projectCover" style="--card-gradient: linear-gradient(135deg, #1e293b, #0f172a);">
+          <div class="project-image__placeholder">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="8" fill="currentColor" opacity="0.1"/><path d="M20 44L28 28L36 38L44 20L52 44H20Z" fill="currentColor" opacity="0.2"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-challenge section">
+      <div class="container container--narrow">
+        <div class="section__header">
+          <span class="section__tag">Challenge</span>
+          <h2 class="section__title">The problem</h2>
+        </div>
+        <div class="project-challenge__content">
+          <p id="projectChallenge"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-process section">
+      <div class="container container--narrow">
+        <div class="section__header">
+          <span class="section__tag">Process</span>
+          <h2 class="section__title">The approach</h2>
+        </div>
+        <div class="project-process__steps" id="projectProcessSteps"></div>
+      </div>
+    </section>
+
+    <section class="project-outcome section">
+      <div class="container container--narrow">
+        <div class="section__header">
+          <span class="section__tag">Outcome</span>
+          <h2 class="section__title">The impact</h2>
+        </div>
+        <div class="project-outcome__metrics" id="projectMetrics"></div>
+      </div>
+    </section>
+
+    <section class="project-nav section">
+      <div class="container">
+        <div class="project-nav__inner">
+          <a href="projects.html" class="btn btn--ghost" data-magnetic>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="btn__text">All Projects</span>
+          </a>
+          <div class="project-nav__arrows">
+            <a href="#" class="btn btn--ghost" id="prevProject" data-magnetic>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="btn__text">Previous</span>
+            </a>
+            <a href="#" class="btn btn--ghost" id="nextProject" data-magnetic>
+              <span class="btn__text">Next</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Ahmad Hassan. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="mailto:hello@ahmadhassan.design" class="footer__link">Email</a>
+        <a href="#" class="footer__link">LinkedIn</a>
+        <a href="#" class="footer__link">Dribbble</a>
+        <a href="#" class="footer__link">Calendly</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.3.23/dist/lenis.min.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

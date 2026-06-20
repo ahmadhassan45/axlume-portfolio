@@ -1,0 +1,8 @@
+github-mcp-server/
+github-mcp-server.zip
+*.exe
+*.zip
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
